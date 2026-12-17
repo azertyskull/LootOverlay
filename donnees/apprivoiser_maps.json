@@ -1,0 +1,521 @@
+{
+ "version": "2026-12-17",
+ "note_en": "map boss, Natural Order node",
+ "note_fr": "boss de la map, nœud L'Ordre naturel",
+ "sources": [
+  "https://poe2db.tw/us/Tame_Beast",
+  "https://poe2db.tw/us/Maps",
+  "https://www.aoeah.com/news/4558--poe-2-05-best-tame-beast-bosses--companions-tier-list-return-of-the-ancients"
+ ],
+ "cartes": {
+  "AlpineRidge": {
+   "boss": "Ignatia, the Flame-Sworn; Gelida, the Frost-Tongue",
+   "capturable": []
+  },
+  "AridPlains": {
+   "boss": "Akthi, the Final Sting; Anundr, the Sandworm",
+   "capturable": [
+    [
+     "A",
+     "Akthi, the Final Sting",
+     "very consistent, impale",
+     "très régulier, empalement"
+    ],
+    [
+     "D",
+     "Anundr, the Sandworm",
+     "can't move",
+     "immobile"
+    ]
+   ]
+  },
+  "Augury": {
+   "boss": "Gressor-Kul, the Apex",
+   "capturable": [
+    [
+     "C",
+     "Gressor-Kul, the Apex",
+     "map Xyclucian, may not follow",
+     "Xyclucian des maps, suit mal"
+    ]
+   ]
+  },
+  "AzmerianRanges": {
+   "boss": "Morwyn, the Kinslayer",
+   "capturable": []
+  },
+  "Backwash": {
+   "boss": "Yaota, the Loathsome",
+   "capturable": []
+  },
+  "Bastille": {
+   "boss": "Veynar, the Frostbane",
+   "capturable": []
+  },
+  "Bloodwood": {
+   "boss": "Gorian, the Moving Earth",
+   "capturable": [
+    [
+     "C",
+     "Gorian, the Moving Earth",
+     "tanky, burrows",
+     "solide, s'enfouit"
+    ]
+   ]
+  },
+  "BloomingField": {
+   "boss": "The Black Crow",
+   "capturable": [
+    [
+     "B",
+     "The Black Crow",
+     "high damage, fast",
+     "gros dégâts, rapide"
+    ]
+   ]
+  },
+  "Bluff": {
+   "boss": "Gressor-Kul, the Apex",
+   "capturable": [
+    [
+     "C",
+     "Gressor-Kul, the Apex",
+     "map Xyclucian, may not follow",
+     "Xyclucian des maps, suit mal"
+    ]
+   ]
+  },
+  "BurialBog": {
+   "boss": "Grudgelash, Vile Thorn",
+   "capturable": []
+  },
+  "Caldera": {
+   "boss": "The Ravenous Fang",
+   "capturable": [
+    [
+     "D",
+     "The Ravenous Fang",
+     "map Blind Beast, nothing special",
+     "Bête aveugle des maps, rien de spécial"
+    ]
+   ]
+  },
+  "Canyon": {
+   "boss": "Morvak, the Infernal",
+   "capturable": [
+    [
+     "S",
+     "Morvak, the Infernal",
+     "highest damage, tanky, fire",
+     "plus gros dégâts, solide, feu"
+    ]
+   ]
+  },
+  "Cenotes": {
+   "boss": "Bahlak, the Sky Seer",
+   "capturable": [
+    [
+     "A",
+     "Bahlak, the Sky Seer",
+     "tornado form, slow",
+     "forme de tornade, lent"
+    ]
+   ]
+  },
+  "Channel": {
+   "boss": "Hask, the Fallen Son",
+   "capturable": []
+  },
+  "Cliffside": {
+   "boss": "Brakkus, the Juggernaut",
+   "capturable": []
+  },
+  "Colony": {
+   "boss": "Chetza, the Feathered Plague",
+   "capturable": [
+    [
+     "A",
+     "Chetza, the Feathered Plague",
+     "burst, very slow",
+     "gros dégâts en rafale, très lent"
+    ]
+   ]
+  },
+  "Creek": {
+   "boss": "Tierney, the Hateful",
+   "capturable": []
+  },
+  "CrimsonShores": {
+   "boss": "Volkhar, the Emberborn",
+   "capturable": []
+  },
+  "Crypt": {
+   "boss": "Meltwax, Mockery of Faith",
+   "capturable": []
+  },
+  "Decay": {
+   "boss": "The Fungus Behemoth",
+   "capturable": []
+  },
+  "Deforestation": {
+   "boss": "Morwyn, the Kinslayer",
+   "capturable": []
+  },
+  "DerelictMansion": {
+   "boss": "Varloch, the Ashen Lord; Avelyne, the Withered Rose",
+   "capturable": []
+  },
+  "Deserted": {
+   "boss": "Lord of the Pit",
+   "capturable": []
+  },
+  "Epitaph": {
+   "boss": "Saphira, The Dread Consort",
+   "capturable": []
+  },
+  "Flotsam": {
+   "boss": "Malgor, the Nautilord",
+   "capturable": []
+  },
+  "Forge": {
+   "boss": "Vastweld, the Colossal Guardian",
+   "capturable": []
+  },
+  "Fortress": {
+   "boss": "Caedron, the Hyena Lord",
+   "capturable": [
+    [
+     "?",
+     "Caedron, the Hyena Lord",
+     "beast, not ranked yet",
+     "bête, pas encore classée"
+    ]
+   ]
+  },
+  "FrozenFalls": {
+   "boss": "Thraeven, Wing of Winter",
+   "capturable": [
+    [
+     "B",
+     "Thraeven, Wing of Winter",
+     "map version of Rakkar",
+     "version map de Rakkar"
+    ]
+   ]
+  },
+  "Greenhouse": {
+   "boss": "Rootgrasp, the Hateful Forest",
+   "capturable": []
+  },
+  "Grimhaven": {
+   "boss": "Saphira, The Dread Consort",
+   "capturable": []
+  },
+  "Headland": {
+   "boss": "Hask, the Fallen Son",
+   "capturable": []
+  },
+  "HiddenGrotto": {
+   "boss": "Zar Wali, the Bone Tyrant",
+   "capturable": []
+  },
+  "Hive": {
+   "boss": "The Fungus Behemoth",
+   "capturable": []
+  },
+  "IceCave": {
+   "boss": "The Frostborn Fiend",
+   "capturable": [
+    [
+     "?",
+     "The Frostborn Fiend",
+     "beast, not ranked yet",
+     "bête, pas encore classée"
+    ]
+   ]
+  },
+  "LoftySummit": {
+   "boss": "Oloton, the Remorseless",
+   "capturable": []
+  },
+  "LostTowers": {
+   "boss": "Incarnation of Death",
+   "capturable": []
+  },
+  "Marrow": {
+   "boss": "Zar Wali, the Bone Tyrant",
+   "capturable": []
+  },
+  "Mesa": {
+   "boss": "Karash, The Dune Dweller",
+   "capturable": [
+    [
+     "C",
+     "Karash, The Dune Dweller",
+     "can't move on its own",
+     "ne se déplace pas seul"
+    ]
+   ]
+  },
+  "Mineshaft": {
+   "boss": "Vorrik, The Infernal Engineer",
+   "capturable": []
+  },
+  "Mire": {
+   "boss": "Riona, Winter's Cackle",
+   "capturable": []
+  },
+  "Necropolis": {
+   "boss": "Tycho, the Black Praetor",
+   "capturable": []
+  },
+  "Oasis": {
+   "boss": "Ishtaroth, the Perennial",
+   "capturable": []
+  },
+  "OrnateChambers": {
+   "boss": "Serath, the Scaled One",
+   "capturable": []
+  },
+  "Overgrown": {
+   "boss": "Tetzcatl, the Blazing Guardian",
+   "capturable": []
+  },
+  "Penitentiary": {
+   "boss": "Pirasha, the Forgotten Prisoner",
+   "capturable": []
+  },
+  "Pit": {
+   "boss": "Brakkus, the Juggernaut",
+   "capturable": []
+  },
+  "Plantation": {
+   "boss": "Varloch, the Ashen Lord",
+   "capturable": []
+  },
+  "Plaza": {
+   "boss": "The Heinous Violation",
+   "capturable": []
+  },
+  "Port": {
+   "boss": "Malgor, the Nautilord",
+   "capturable": []
+  },
+  "RaucousMenagerie": {
+   "boss": "",
+   "capturable": [
+    [
+     "C",
+     "Karash, The Dune Dweller",
+     "can't move on its own",
+     "ne se déplace pas seul"
+    ]
+   ]
+  },
+  "Ravine": {
+   "boss": "Tetzcatl, the Blazing Guardian",
+   "capturable": []
+  },
+  "RazedFields": {
+   "boss": "Elvara, the Savage Flame; Rael, the Frost Hand",
+   "capturable": []
+  },
+  "Reservoir": {
+   "boss": "Grudgelash, Vile Thorn",
+   "capturable": []
+  },
+  "Riverhold": {
+   "boss": "Thariel, the Umbral Wraith",
+   "capturable": []
+  },
+  "Riverside": {
+   "boss": "Zekoa, the Headcrusher",
+   "capturable": [
+    [
+     "S",
+     "Zekoa, the Headcrusher",
+     "map version of Mighty Silverfist",
+     "version map de Poing d'argent"
+    ]
+   ]
+  },
+  "Rockpools": {
+   "boss": "Brughor, the Insatiable",
+   "capturable": []
+  },
+  "Rugosa": {
+   "boss": "Syvora, Daughter of the Deep",
+   "capturable": []
+  },
+  "Rupture": {
+   "boss": "Zekoa, the Headcrusher",
+   "capturable": [
+    [
+     "S",
+     "Zekoa, the Headcrusher",
+     "map version of Mighty Silverfist",
+     "version map de Poing d'argent"
+    ]
+   ]
+  },
+  "Rustbowl": {
+   "boss": "Gozen, Rebellious Rustlord",
+   "capturable": []
+  },
+  "Sanctuary": {
+   "boss": "Pirasha, the Forgotten Prisoner",
+   "capturable": []
+  },
+  "Sandspit": {
+   "boss": "Chetza, the Feathered Plague; The Sandstrider",
+   "capturable": [
+    [
+     "A",
+     "Chetza, the Feathered Plague",
+     "burst, very slow",
+     "gros dégâts en rafale, très lent"
+    ],
+    [
+     "B",
+     "The Sandstrider",
+     "like Great White One",
+     "comme le Grand Blanc"
+    ]
+   ]
+  },
+  "Savanna": {
+   "boss": "Caedron, the Hyena Lord",
+   "capturable": [
+    [
+     "?",
+     "Caedron, the Hyena Lord",
+     "beast, not ranked yet",
+     "bête, pas encore classée"
+    ]
+   ]
+  },
+  "Seepage": {
+   "boss": "The Fungus Behemoth",
+   "capturable": []
+  },
+  "Sinkhole": {
+   "boss": "Yama The White",
+   "capturable": [
+    [
+     "D",
+     "Yama the White",
+     "very slow",
+     "très lent"
+    ]
+   ]
+  },
+  "SinterRift": {
+   "boss": "Brughor, the Insatiable",
+   "capturable": []
+  },
+  "Slash": {
+   "boss": "The Black Crow",
+   "capturable": [
+    [
+     "B",
+     "The Black Crow",
+     "high damage, fast",
+     "gros dégâts, rapide"
+    ]
+   ]
+  },
+  "Slick": {
+   "boss": "Vorrik, The Infernal Engineer",
+   "capturable": []
+  },
+  "Snowfall": {
+   "boss": "Thariel, the Umbral Wraith",
+   "capturable": []
+  },
+  "SpiderWoods": {
+   "boss": "Rootgrasp, the Hateful Forest",
+   "capturable": []
+  },
+  "Spring_": {
+   "boss": "Manassa, the Serpent Queen",
+   "capturable": []
+  },
+  "SteamingSprings": {
+   "boss": "Manassa, the Serpent Queen",
+   "capturable": []
+  },
+  "Steppe": {
+   "boss": "Gozen, Rebellious Rustlord",
+   "capturable": []
+  },
+  "Stronghold": {
+   "boss": "The Shackled Horror",
+   "capturable": []
+  },
+  "Suburb": {
+   "boss": "Tycho, the Black Praetor",
+   "capturable": []
+  },
+  "SulphuricCaverns": {
+   "boss": "The Bone Colossus; Lord of the Pit",
+   "capturable": []
+  },
+  "Sump": {
+   "boss": "Brakka, the Withered Crone",
+   "capturable": []
+  },
+  "SunTemple": {
+   "boss": "Tonqui, Seer of the Sun",
+   "capturable": []
+  },
+  "Swarm": {
+   "boss": "Gorian, the Moving Earth",
+   "capturable": [
+    [
+     "C",
+     "Gorian, the Moving Earth",
+     "tanky, burrows",
+     "solide, s'enfouit"
+    ]
+   ]
+  },
+  "Trenches": {
+   "boss": "Gorian, the Moving Earth",
+   "capturable": [
+    [
+     "C",
+     "Gorian, the Moving Earth",
+     "tanky, burrows",
+     "solide, s'enfouit"
+    ]
+   ]
+  },
+  "VaalCity": {
+   "boss": "Viper Napuatzi",
+   "capturable": []
+  },
+  "WaywardIsle": {
+   "boss": "Lord of the Pit",
+   "capturable": []
+  },
+  "Wetlands": {
+   "boss": "Caedron, the Hyena Lord",
+   "capturable": [
+    [
+     "?",
+     "Caedron, the Hyena Lord",
+     "beast, not ranked yet",
+     "bête, pas encore classée"
+    ]
+   ]
+  },
+  "Willow": {
+   "boss": "Connal, the Tormented",
+   "capturable": []
+  },
+  "Woodland": {
+   "boss": "Murtagh, the Engorged; Colm, the Rancorous",
+   "capturable": []
+  }
+ }
+}
