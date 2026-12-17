@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17b",
+ "version": "2026-12-17c",
  "note_en": "map boss, Natural Order node",
  "note_fr": "boss de la map, nœud L'Ordre naturel",
  "sources": [
@@ -240,7 +240,10 @@
   },
   "LostTowers": {
    "boss": "Incarnation of Death",
-   "capturable": []
+   "capturable": [],
+   "possibles": [
+    "Vile Vulture"
+   ]
   },
   "Marrow": {
    "boss": "Zar Wali, the Bone Tyrant",
@@ -565,5 +568,92 @@
   "Ulvang, the Frost Claw": "?",
   "The Carnivorous Queen": "?",
   "The Ninth Treasure of Keth": "?"
+ },
+ "especes": {
+  "Diretusk Boar": [
+   "A",
+   "39% of Spirit Walkers",
+   "39 % des Spirit Walker"
+  ],
+  "Plague Harvester": [
+   "A",
+   "27% of Spirit Walkers",
+   "27 % des Spirit Walker"
+  ],
+  "Quadrilla": [
+   "A",
+   "21% of Spirit Walkers",
+   "21 % des Spirit Walker"
+  ],
+  "Antlion Charger": [
+   "B",
+   "13% of Spirit Walkers",
+   "13 % des Spirit Walker"
+  ],
+  "Drudge Osseodon": [
+   "B",
+   "high base stats",
+   "grosses stats de base"
+  ],
+  "Black Strider": [
+   "B",
+   "high base stats",
+   "grosses stats de base"
+  ],
+  "Elephant Tortoise": [
+   "B",
+   "very tanky",
+   "très solide"
+  ],
+  "Bramble Burrower": [
+   "C",
+   "good base stats",
+   "bonnes stats de base"
+  ],
+  "Bramble Hulk": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Gargantuan Wasp": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Rageful Minotaur": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Cinderback Crab": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Vile Vulture": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Goliath Shrike": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Ravenous Cerberus": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Giant Opossum": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ],
+  "Alpha Primate": [
+   "C",
+   "average base stats",
+   "stats de base moyennes"
+  ]
  }
 }
