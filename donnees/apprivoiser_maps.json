@@ -3,8 +3,9 @@
  "note_en": "map boss, Natural Order node",
  "note_fr": "boss de la map, nœud L'Ordre naturel",
  "sources": [
-  "https://poe2db.tw/us/Tame_Beast",
+  "https://poe2db.tw/fr/Tame_Beast",
   "https://poe2db.tw/us/Maps",
+  "https://poe2db.tw/us/Tame_Beast",
   "https://www.aoeah.com/news/4558--poe-2-05-best-tame-beast-bosses--companions-tier-list-return-of-the-ancients"
  ],
  "cartes": {
@@ -705,5 +706,1055 @@
  },
  "noms_fr_manquants": [
   "The Frostborn Fiend"
+ ],
+ "monstres_betes": [
+  [
+   "Abyss Fish",
+   "Poisson des abysses"
+  ],
+  [
+   "Adelina, Guardian of the Pearl",
+   "Adelina, la Gardienne de la perle"
+  ],
+  [
+   "Adorned Beetle",
+   "Coléoptère orné"
+  ],
+  [
+   "Adorned Scarab",
+   "Scarabée orné"
+  ],
+  [
+   "Akthi, the Final Sting",
+   "Akthi, l'Ultime piqûre"
+  ],
+  [
+   "Albino Rhoa",
+   "Rhoa albinos"
+  ],
+  [
+   "Alpha Primate",
+   "Primate alpha"
+  ],
+  [
+   "Amphibious Prowler",
+   "Traqueur amphibie"
+  ],
+  [
+   "Ancestral Jade Hulk",
+   "Mastodonte de jade ancestral"
+  ],
+  [
+   "Ancestral Spirit Turtle",
+   "Tortue-esprit ancestrale"
+  ],
+  [
+   "Ant Roach",
+   "Cafard-fourmi"
+  ],
+  [
+   "Antlion Charger",
+   "Chargeur fourmi-lion"
+  ],
+  [
+   "Anundr, the Sandworm",
+   "Anundr, le Ver des sables"
+  ],
+  [
+   "Armoured Parasite",
+   "Parasite cuirassé"
+  ],
+  [
+   "Armoured Rhex",
+   "Rhex blindé"
+  ],
+  [
+   "Ashar, the Sand Mother",
+   "Ashar, la Mère des sables"
+  ],
+  [
+   "Azmerian Wolf",
+   "Loup azmérien"
+  ],
+  [
+   "Bahlak, the Sky Seer",
+   "Bahlak, l'Augure du Ciel"
+  ],
+  [
+   "Bane Sapling",
+   "Jeune pousse du fléau"
+  ],
+  [
+   "Barok, Champion of Blood",
+   "Barok, Champion du Sang"
+  ],
+  [
+   "Black Strider",
+   "Arpenteuse noire"
+  ],
+  [
+   "Bleating Butcher",
+   "Bleating Butcher"
+  ],
+  [
+   "Bleating Crusher",
+   "Bleating Crusher"
+  ],
+  [
+   "Bleating Gladiator",
+   "Bleating Gladiator"
+  ],
+  [
+   "Bleating Smasher",
+   "Bleating Smasher"
+  ],
+  [
+   "Blighted Corpsepincer",
+   "Pince-cadavres infesté"
+  ],
+  [
+   "Blighted Firefly",
+   "Luciole infestée"
+  ],
+  [
+   "Blightmother",
+   "Mère de l'Infestation"
+  ],
+  [
+   "Bloated Maw",
+   "Mâchoire boursouflée"
+  ],
+  [
+   "Blood-fevered Tuskbeast",
+   "Bête à défenses fièvresang"
+  ],
+  [
+   "Bloodgulp",
+   "Gouffresang"
+  ],
+  [
+   "Bloodthief Queen",
+   "Reine vole-sang"
+  ],
+  [
+   "Bloodthief Wasp",
+   "Guêpe vole-sang"
+  ],
+  [
+   "Bramble Ape",
+   "Singe épineux"
+  ],
+  [
+   "Bramble Burrower",
+   "Fouisseur épineux"
+  ],
+  [
+   "Bramble Hulk",
+   "Mastodonte épineux"
+  ],
+  [
+   "Bramble Rhoa",
+   "Rhoa épineux"
+  ],
+  [
+   "Brimstone Crab",
+   "Crabe sulfureux"
+  ],
+  [
+   "Brine Maiden",
+   "Vierge de saumure"
+  ],
+  [
+   "Cackling Companion",
+   "Compagnon gloussant"
+  ],
+  [
+   "Caedron, the Hyena Lord",
+   "Caedron, le Seigneur des hyènes"
+  ],
+  [
+   "Captive Stoneback Rhoa",
+   "Rhoa dos-rocailleux captif"
+  ],
+  [
+   "Carnivorous Thorns",
+   "Épines carnivores"
+  ],
+  [
+   "Carrion Gull",
+   "Goéland charognard"
+  ],
+  [
+   "Cask Crawler",
+   "Cask Crawler"
+  ],
+  [
+   "Caustic Crab",
+   "Crabe caustique"
+  ],
+  [
+   "Cecaelian Angler",
+   "Poisson-pêcheur cécaëlien"
+  ],
+  [
+   "Cecaelian Crab",
+   "Crabe cécaëlien"
+  ],
+  [
+   "Cecaelian Ravager",
+   "Ravageur cécaëlien"
+  ],
+  [
+   "Cerberic Bat",
+   "Chauve-souris cerbérique"
+  ],
+  [
+   "Chained Chimera",
+   "Chimère enchaînée"
+  ],
+  [
+   "Chameleon Drake",
+   "Dragon caméléon"
+  ],
+  [
+   "Chaw Mongrel",
+   "Bâtard recousu"
+  ],
+  [
+   "Chetza, the Feathered Plague",
+   "Chetza, la Peste à plumes"
+  ],
+  [
+   "Chyme Skitterer",
+   "Chyme rampant"
+  ],
+  [
+   "Cinder Spider",
+   "Araignée de braise"
+  ],
+  [
+   "Cinderback Crab",
+   "Crabe dos-cendré"
+  ],
+  [
+   "Clawcrunch",
+   "Craquepince"
+  ],
+  [
+   "Coconut Crab",
+   "Crabe des cocotiers"
+  ],
+  [
+   "Corpse Beetle",
+   "Coléoptère cadavérique"
+  ],
+  [
+   "Count Geonor",
+   "Comte Géonor"
+  ],
+  [
+   "Court Werewolf",
+   "Loup-garou courtisan"
+  ],
+  [
+   "Crag Leaper",
+   "Bondisseur des rochers"
+  ],
+  [
+   "Crested Behemoth",
+   "Béhémoth à crête"
+  ],
+  [
+   "Crizar, the Glacial Screech",
+   ""
+  ],
+  [
+   "Cultivated Grove",
+   "Bosquet cultivé"
+  ],
+  [
+   "Dark Consequence",
+   "Sombre conséquence"
+  ],
+  [
+   "Dezzic Bombardier",
+   "Bombardier dézzique"
+  ],
+  [
+   "Dezzic Burstbug",
+   "Éclatecheron dézzique"
+  ],
+  [
+   "Dezzic Nettler",
+   "Aiguillonneur dézzique"
+  ],
+  [
+   "Dezzic Soldier",
+   "Soldat dezzique"
+  ],
+  [
+   "Diretusk Boar",
+   "Sanglier à grandes défenses"
+  ],
+  [
+   "Drudge Osseodon",
+   "Osséodon besogneux"
+  ],
+  [
+   "Dune Lurker",
+   "Rôdeur des dunes"
+  ],
+  [
+   "Elephant Tortoise",
+   "Éléphant-tortue"
+  ],
+  [
+   "Entrailhome Shambler",
+   "Titubant résidentrailles"
+  ],
+  [
+   "Eridon, Champion of Sand",
+   "Éridon, Champion des Sables"
+  ],
+  [
+   "Experimental Boar",
+   "Sanglier expérimental"
+  ],
+  [
+   "Experimental Cobra",
+   "Cobra expérimental"
+  ],
+  [
+   "Experimental Primate",
+   "Primate expérimental"
+  ],
+  [
+   "Explosive Toad",
+   "Crapaud explosif"
+  ],
+  [
+   "Feral Bat",
+   "Chauve-souris sauvage"
+  ],
+  [
+   "Feral Primate",
+   "Primate sauvage"
+  ],
+  [
+   "Fettered Spider",
+   "Araignée entravée"
+  ],
+  [
+   "Fettered Writher",
+   "Entortilleur entravé"
+  ],
+  [
+   "Flesh Larva",
+   "Larve charnue"
+  ],
+  [
+   "Fleshpierce",
+   "Perce-chair"
+  ],
+  [
+   "Frost Werewolf",
+   "Frost Werewolf"
+  ],
+  [
+   "Fungal Artillery",
+   "Artillerie fongique"
+  ],
+  [
+   "Fungal Reaver",
+   "Ravageur fongique"
+  ],
+  [
+   "Fungal Wolf",
+   "Loup fongique"
+  ],
+  [
+   "Gargantuan Wasp",
+   "Guêpe gargantuesque"
+  ],
+  [
+   "Giant Maw",
+   "Mâchoire géante"
+  ],
+  [
+   "Giant Opossum",
+   "Opossum géant"
+  ],
+  [
+   "Giant Ugly Toad",
+   "Crapaud géant affreux"
+  ],
+  [
+   "Gilded Beetle",
+   "Coléoptère doré"
+  ],
+  [
+   "Gilgakire, the Sand Stalker",
+   "Gilgakire, la Traqueuse des Sables"
+  ],
+  [
+   "Goliath Shrike",
+   "Pie-grièche colossale"
+  ],
+  [
+   "Gorian, the Moving Earth",
+   "Gorian, le Trouble-terre"
+  ],
+  [
+   "Great White One",
+   "Le Grand Blanc"
+  ],
+  [
+   "Gressor-Kul, the Apex",
+   "Gressor-Kul, l'Apex"
+  ],
+  [
+   "Guardian Lizard",
+   "Lézard gardien"
+  ],
+  [
+   "Guardian Turtle",
+   "Tortue gardienne"
+  ],
+  [
+   "Hatchling",
+   "Progéniture arachnéenne"
+  ],
+  [
+   "Hungry Wolf",
+   "Loup affamé"
+  ],
+  [
+   "Hyena Demon",
+   "Hyène démoniaque"
+  ],
+  [
+   "Infested Anglerfish",
+   "Poisson-pêcheur infesté"
+  ],
+  [
+   "Infested Cadaver",
+   "Cadavre infesté"
+  ],
+  [
+   "Infested Manta",
+   "Raie manta infestée"
+  ],
+  [
+   "Infested Octopus",
+   "Pieuvre infestée"
+  ],
+  [
+   "Infested Turtle",
+   "Tortue infestée"
+  ],
+  [
+   "Jaguar Familiar",
+   "Familier jaguar"
+  ],
+  [
+   "Karash, The Dune Dweller",
+   "Karash, l'Occupante des dunes"
+  ],
+  [
+   "Krell Fleshgouger",
+   "Tranche-chair Krell"
+  ],
+  [
+   "Krell Skullcrawler",
+   "Gratte-crâne Krell"
+  ],
+  [
+   "Kreth Parasite",
+   "Parasite de Kreth"
+  ],
+  [
+   "Loyal Jaguar",
+   "Jaguar loyal"
+  ],
+  [
+   "Luminous Jellyfish",
+   "Méduse lumineuse"
+  ],
+  [
+   "Luminous Spinefish",
+   "Poissépine lumineux"
+  ],
+  [
+   "Mangy Dog",
+   "Chien galeux"
+  ],
+  [
+   "Manshrike",
+   "Homme pie-grièche"
+  ],
+  [
+   "Mantis Rat",
+   "Mante-rat"
+  ],
+  [
+   "Maw Demon",
+   "Mâchoire démoniaque"
+  ],
+  [
+   "Mighty Silverfist",
+   "Poing d'argent, le Puissant"
+  ],
+  [
+   "Mimbok, the Enslaved",
+   "Mimbok, l'Asservi"
+  ],
+  [
+   "Mist Raven",
+   "Corbeau brumeux"
+  ],
+  [
+   "Moray Clan",
+   "Clan de la murène"
+  ],
+  [
+   "Morvak, the Infernal",
+   "Morvak, l’Infernal"
+  ],
+  [
+   "Nameless Burrower",
+   "Fouisseur innommé"
+  ],
+  [
+   "Nameless Dweller",
+   "Résident innommé"
+  ],
+  [
+   "Nameless Horror",
+   "Horreur innommée"
+  ],
+  [
+   "Nameless Hulk",
+   "Mastodonte innommé"
+  ],
+  [
+   "Nameless Imp",
+   "Diablotin innommé"
+  ],
+  [
+   "Nameless Lurker",
+   "Rôdeur innommé"
+  ],
+  [
+   "Netor, the Gem-Crusted",
+   "Netor, the Gem-Crusted"
+  ],
+  [
+   "Nettle Ant",
+   "Fourmi urticante"
+  ],
+  [
+   "Ngamahu Ravager",
+   "Ravageur de Ngamahu"
+  ],
+  [
+   "Nymph Wasp",
+   "Guêpe-nymphe"
+  ],
+  [
+   "Pack Werewolf",
+   "Loup-garou de meute"
+  ],
+  [
+   "Parasitic Cacti",
+   "Cactus parasite"
+  ],
+  [
+   "Parasitic Monstrosity",
+   "Monstruosité parasite"
+  ],
+  [
+   "Petulant Stonemaw",
+   "Mâchoire de pierre pétulante"
+  ],
+  [
+   "Pit Hound",
+   "Molosse de la Fosse"
+  ],
+  [
+   "Plague Harvester",
+   "Moissonneur de la peste"
+  ],
+  [
+   "Plague Nymph",
+   "Nymphe de la peste"
+  ],
+  [
+   "Plague Swarm",
+   "Essaim de la peste"
+  ],
+  [
+   "Plagueling",
+   "Progéniture de la Peste"
+  ],
+  [
+   "Porcupine Crab",
+   "Crabe porc-épic"
+  ],
+  [
+   "Porcupine Goliath",
+   "Porc-épic colossal"
+  ],
+  [
+   "Primal Familiar",
+   "Familier primitif"
+  ],
+  [
+   "Primal Spirit",
+   "Esprit primitif"
+  ],
+  [
+   "Primate Chieftain Spirit",
+   "Chef primate spirituel"
+  ],
+  [
+   "Primordial Shrieker",
+   "Hurleur primordial"
+  ],
+  [
+   "Prowling Chimeral",
+   "Chiméral rôdeur"
+  ],
+  [
+   "Quadrilla",
+   "Quadrille"
+  ],
+  [
+   "Quadrilla Sergeant",
+   "Sergent quadrille"
+  ],
+  [
+   "Quill Crab",
+   "Crabe à piquants"
+  ],
+  [
+   "Rabid Dog",
+   "Chien rabique"
+  ],
+  [
+   "Radafilk, Champion of Bone",
+   "Radafilk, Champion of Bone"
+  ],
+  [
+   "Rageful Minotaur",
+   "Minotaure enragé"
+  ],
+  [
+   "Rakkar, the Frozen Talon",
+   "Rakkar, la Serre gelée"
+  ],
+  [
+   "Rashida's Osseodon",
+   "Osséodon de Rashida"
+  ],
+  [
+   "Rasp Scavenger",
+   "Charognard irritant"
+  ],
+  [
+   "Rathbreaker",
+   "Brise-muraille"
+  ],
+  [
+   "Ravenous Cerberus",
+   "Cerbère vorace"
+  ],
+  [
+   "Ravenous Swarm",
+   "Essaim vorace"
+  ],
+  [
+   "Regurgitating Vulture",
+   "Vautour régurgiteur"
+  ],
+  [
+   "Rhex",
+   "Rhex"
+  ],
+  [
+   "Rhoa Companion",
+   "Compagnon rhoa"
+  ],
+  [
+   "River Drake",
+   "Dragon des rivières"
+  ],
+  [
+   "Rootmaw Bulb",
+   "Bulbe mâcheracine"
+  ],
+  [
+   "Rootmaw Cutting",
+   "Bouture mâcheracine"
+  ],
+  [
+   "Rootmaw Mangler",
+   "Broyeur mâcheracine"
+  ],
+  [
+   "Rootmaw Sire",
+   "Géniteur mâcheracine"
+  ],
+  [
+   "Rotten Wolf",
+   "Loup pourri"
+  ],
+  [
+   "Rotting Crow",
+   "Corbeau putride"
+  ],
+  [
+   "Ryaldon, the Flaming Tyrant",
+   ""
+  ],
+  [
+   "Sanguar Chimera",
+   "Chimère sanguar"
+  ],
+  [
+   "Scarecrow Beast",
+   "Épouvantail bestial"
+  ],
+  [
+   "Scorpion Monkey",
+   "Singe-scorpion"
+  ],
+  [
+   "Scourge of the Skies",
+   "Le Fléau des Cieux"
+  ],
+  [
+   "Scute Lizard",
+   "Lézard à scutelles"
+  ],
+  [
+   "Serpentine Familiar",
+   "Familier serpentin"
+  ],
+  [
+   "Sewer Rat",
+   "Rat d'égout"
+  ],
+  [
+   "Siro, the Tortured Beast",
+   "Siro, la Bête torturée"
+  ],
+  [
+   "Skeleton Spriggan",
+   "Spriggan squelettique"
+  ],
+  [
+   "Skittering Jellycrab",
+   "Crabe-méduse grouillant"
+  ],
+  [
+   "Skullbearer",
+   "Porte-crâne"
+  ],
+  [
+   "Slitherspitter",
+   "Cracheur serpentin"
+  ],
+  [
+   "Snake",
+   "Serpent"
+  ],
+  [
+   "Snakethroat Shambler",
+   "Titubant étranglé"
+  ],
+  [
+   "Soot Weaver",
+   "Tisseuse de suie"
+  ],
+  [
+   "Spiked Ray",
+   "Raie épineuse"
+  ],
+  [
+   "Spiked Scuttler",
+   "Carapateur épineux"
+  ],
+  [
+   "Spire Burrower",
+   "Fouisseur des cîmes"
+  ],
+  [
+   "Spore Hound",
+   "Molosse à spores"
+  ],
+  [
+   "Sporebearer",
+   "Porte-spore"
+  ],
+  [
+   "Stag Spirit",
+   "Cerf spirituel"
+  ],
+  [
+   "Starlit Harvester",
+   "Moissonneur étoilé"
+  ],
+  [
+   "Starlit Nymph",
+   "Nymphe étoilée"
+  ],
+  [
+   "Stoneback Rhoa",
+   "Rhoa dos-rocailleux"
+  ],
+  [
+   "Stoneclad Gorilla",
+   "Gorille recouvert de pierre"
+  ],
+  [
+   "Subdued Behemoth",
+   "Béhémoth assujetti"
+  ],
+  [
+   "Sun Clan Scavenger",
+   "Charognard du clan du Soleil"
+  ],
+  [
+   "Swarming Wasp",
+   "Guêpe grouillante"
+  ],
+  [
+   "Tarnished Beetle",
+   "Coléoptère terni"
+  ],
+  [
+   "Tarnished Scarab",
+   "Scarabée terni"
+  ],
+  [
+   "Tawhoa's Boar",
+   "Sanglier de Tawhoa"
+  ],
+  [
+   "Tawhoa's Tuatara",
+   "Sphénodon de Tawhoa"
+  ],
+  [
+   "Tendril Prowler",
+   "Rôdeur filamenteux"
+  ],
+  [
+   "Testling",
+   "Insectest"
+  ],
+  [
+   "The Black Crow",
+   "Le Corbeau noir"
+  ],
+  [
+   "The Blind Beast",
+   "La Bête aveugle"
+  ],
+  [
+   "The Brood Queen",
+   "La Reine des couvées"
+  ],
+  [
+   "The Carnivorous Queen",
+   "The Carnivorous Queen"
+  ],
+  [
+   "The Crowbell",
+   "Le Clochebeau"
+  ],
+  [
+   "The Devourer",
+   "Le Dévoreur"
+  ],
+  [
+   "The Frostborn Fiend",
+   "Le monstre né du givre"
+  ],
+  [
+   "The Ninth Treasure of Keth",
+   "Le Neuvième trésor de Keth"
+  ],
+  [
+   "The Noxious Behemoth",
+   "Le Béhémoth nocif"
+  ],
+  [
+   "The Rain Festival Beetle",
+   "Le coléoptère du Festival de la Pluie"
+  ],
+  [
+   "The Ravenous Fang",
+   "Le Croc affamé"
+  ],
+  [
+   "The Sandstrider",
+   "Le Chevaucheur de sable"
+  ],
+  [
+   "Thraeven, Wing of Winter",
+   "Thraeven, Aile de l'Hiver"
+  ],
+  [
+   "Tombshrieker",
+   "Hurleur des tombes"
+  ],
+  [
+   "Treant Fungalreaver",
+   "Ravageur fongique tréant"
+  ],
+  [
+   "Ulvang, the Frost Claw",
+   "Ulvang, the Frost Claw"
+  ],
+  [
+   "Unchained Beast",
+   "Bête déchaînée"
+  ],
+  [
+   "Uxmal, the Beastlord",
+   "Uxmal, le Seigneur des bêtes"
+  ],
+  [
+   "Vargir, the Feral Mutt",
+   "Vargir, le Clébard sauvage"
+  ],
+  [
+   "Vault Lurker",
+   "Rôdeur des caveaux"
+  ],
+  [
+   "Venomous Crab",
+   "Crabe venimeux"
+  ],
+  [
+   "Venomous Crab Matriarch",
+   "Matriarche du crabe venimeux"
+  ],
+  [
+   "Verisium Comet-Spawn",
+   "Engeance cométaire de vérisium"
+  ],
+  [
+   "Vesper Bat",
+   "Chauve-souris vespérale"
+  ],
+  [
+   "Vile Vulture",
+   "Vautour ignoble"
+  ],
+  [
+   "Vilespit Gull",
+   "Goéland crache-immondices"
+  ],
+  [
+   "Viper Servant",
+   "Serviteur de la Vipère"
+  ],
+  [
+   "Volatile Boar",
+   "Sanglier instable"
+  ],
+  [
+   "Volatile Scarab",
+   "Scarabée instable"
+  ],
+  [
+   "Volatile Spirit Boar",
+   "Sanglier spectral instable"
+  ],
+  [
+   "Voracious Werewolf",
+   "Loup-garou vorace"
+  ],
+  [
+   "Vornas, the Fell Flame",
+   "Vornas, la Flamme funeste"
+  ],
+  [
+   "Wasp",
+   "Guêpe"
+  ],
+  [
+   "Werewolf Companion",
+   "Werewolf Companion"
+  ],
+  [
+   "Werewolf Prowler",
+   "Rôdeur loup-garou"
+  ],
+  [
+   "Wild Bear Spirit",
+   "Ours spirituel sauvage"
+  ],
+  [
+   "Winged Fiend",
+   "Monstre ailé"
+  ],
+  [
+   "Winged Horror",
+   "Horreur ailée"
+  ],
+  [
+   "Wolf Companion",
+   "Compagnon loup"
+  ],
+  [
+   "Xilozoma, the Maw-Beast",
+   "Xilozoma, la Bête-Mâchoire"
+  ],
+  [
+   "Xyclucian, the Chimera",
+   "Xyclucian, la Chimère"
+  ],
+  [
+   "Ylth Eater",
+   "Mangeur ylth"
+  ],
+  [
+   "Ylth Grabber",
+   "Enlaceur ylth"
+  ],
+  [
+   "Ylth Spewer",
+   "Cracheur ylth"
+  ],
+  [
+   "Zekoa, the Headcrusher",
+   "Zékoa, le Fracasseur de crânes"
+  ],
+  [
+   "[DNT-UNUSED] Ice Gorigator",
+   "[DNT-UNUSED] Ice Gorigator"
+  ],
+  [
+   "[DNT-UNUSED] Ice Hound",
+   "[DNT-UNUSED] Ice Hound"
+  ],
+  [
+   "[DNT-UNUSED] Ice Wendigo",
+   "[DNT-UNUSED] Ice Wendigo"
+  ],
+  [
+   "[DNT-UNUSED] Parasite Host",
+   "[DNT-UNUSED] Parasite Host"
+  ],
+  [
+   "[DNT] Azmerian Wisp Swarm",
+   "[DNT] Azmerian Wisp Swarm"
+  ],
+  [
+   "[DNT] Spirit Vessel",
+   "[DNT] Spirit Vessel"
+  ]
  ]
 }
