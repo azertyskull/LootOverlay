@@ -1,0 +1,29 @@
+name: Banc Alt+E
+on:
+  schedule:
+    - cron: "40 4 * * *"      # une fois par jour : quelques catégories collectées, puis la fiabilité recalculée
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: banc
+jobs:
+  banc:
+    runs-on: windows-latest   # le moteur d'Alt+E est écrit pour Windows
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: python banc/collecte.py
+        env:
+          CLE_PSEUDO: ${{ secrets.CLE_EXPORT }}
+      - run: python banc/eval.py
+      - shell: bash
+        run: |
+          git config user.name "banc-bot"
+          git config user.email "banc-bot@users.noreply.github.com"
+          git pull --rebase --autostash || true
+          git add donnees/banc donnees/fiabilite.json
+          git diff --cached --quiet || (git commit -m "Banc Alt+E : collecte et fiabilité" && git push)
