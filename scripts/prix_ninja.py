@@ -13,13 +13,16 @@ def lire(url):
     return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30))
 
 sortie = {"t": time.time(), "date": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "ligue": LIGUE,
-          "echange": {}, "uniques": {}}
+          "echange": {}, "uniques": {}, "images": {}}   # images : nom en minuscules -> adresse de l'icône
 for t in ECHANGE:
     try:
         d = lire("https://poe.ninja/poe2/api/economy/exchange/current/overview?league=%s&type=%s"
                  % (urllib.parse.quote(LIGUE), t))
     except Exception as e:
         print("échange", t, e); continue
+    for i in d.get("items", []):
+        if i.get("image"):
+            sortie["images"][i["name"].lower()] = i["image"]
     sortie["echange"][t] = {"items": [{"id": i["id"], "name": i["name"]} for i in d.get("items", [])],
                             "lines": [{"id": l["id"], "primaryValue": l["primaryValue"]} for l in d.get("lines", [])],
                             "core": {"rates": d.get("core", {}).get("rates", {})}}
@@ -33,6 +36,8 @@ for t in UNIQUES:
         if l.get("corrupted") or not l.get("name") or not l.get("baseType"):
             continue
         k = "%s|%s" % (l["name"].lower(), l["baseType"].lower())
+        if l.get("icon"):
+            sortie["images"].setdefault(l["name"].lower(), l["icon"])
         v = [float(l.get("primaryValue") or 0), int(l.get("listingCount") or 0)]
         if k not in sortie["uniques"] or v[1] > sortie["uniques"][k][1]:
             sortie["uniques"][k] = v
