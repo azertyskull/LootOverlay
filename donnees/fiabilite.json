@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-18 05:12 UTC",
+ "categories": {
+  "weapon.claw_rare": {
+   "n": 0,
+   "trop_peu": true,
+   "collecte": "2026-12-18 05:10 UTC"
+  },
+  "weapon.dagger_rare": {
+   "n": 58,
+   "collecte": "2026-12-18 05:10 UTC",
+   "moteur_couverture": 0.3333333333333333,
+   "moteur_largeur": 6.400458174133668,
+   "moteur_n": 18,
+   "modele_couverture95": 0.9137931034482759,
+   "modele_largeur95": 1306.9021067014555,
+   "r2": 0.4392824771168067,
+   "largeur_sans_modele": 15886.806038593171
+  },
+  "weapon.oneaxe_rare": {
+   "n": 0,
+   "trop_peu": true,
+   "collecte": "2026-12-18 05:11 UTC"
+  },
+  "weapon.onemace_rare": {
+   "n": 52,
+   "collecte": "2026-12-18 05:11 UTC",
+   "moteur_couverture": 0.2777777777777778,
+   "moteur_largeur": 3.04813362194733,
+   "moteur_n": 18,
+   "modele_couverture95": 0.9230769230769231,
+   "modele_largeur95": 15569.96068533811,
+   "r2": 0.13847141330387458,
+   "largeur_sans_modele": 12671.258098484443
+  },
+  "weapon.onesword_rare": {
+   "n": 64,
+   "collecte": "2026-12-18 05:11 UTC",
+   "moteur_couverture": 0.47368421052631576,
+   "moteur_largeur": 8.86896293523025,
+   "moteur_n": 19,
+   "modele_couverture95": 0.90625,
+   "modele_largeur95": 1780.2646389879146,
+   "r2": 0.1574453200250624,
+   "largeur_sans_modele": 2510.6703489831775
+  }
+ }
+}
