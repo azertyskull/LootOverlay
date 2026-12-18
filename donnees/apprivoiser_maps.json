@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17c",
+ "version": "2026-12-18d",
  "note_en": "map boss, Natural Order node",
  "note_fr": "boss de la map, nœud L'Ordre naturel",
  "sources": [
@@ -655,5 +655,55 @@
    "average base stats",
    "stats de base moyennes"
   ]
- }
+ },
+ "noms_fr": {
+  "Morvak, the Infernal": "Morvak, l'Infernal",
+  "Zekoa, the Headcrusher": "Zékoa, le Fracasseur de crânes",
+  "Akthi, the Final Sting": "Akthi, l'Ultime piqûre",
+  "Anundr, the Sandworm": "Anundr, le Ver des sables",
+  "Chetza, the Feathered Plague": "Chetza, la Peste à plumes",
+  "The Sandstrider": "Le Chevaucheur de sable",
+  "Bahlak, the Sky Seer": "Bahlak, l'Augure du Ciel",
+  "The Black Crow": "Le Corbeau noir",
+  "Thraeven, Wing of Winter": "Thraeven, Aile de l'Hiver",
+  "Gressor-Kul, the Apex": "Gressor-Kul, l'Apex",
+  "Karash, The Dune Dweller": "Karash, l'Occupante des dunes",
+  "Gorian, the Moving Earth": "Gorian, le Trouble-terre",
+  "The Ravenous Fang": "Le Croc affamé",
+  "Yama The White": "Yama le Blanc",
+  "Yama the White": "Yama le Blanc",
+  "Caedron, the Hyena Lord": "Caedron, le Seigneur des hyènes",
+  "Quadrilla": "Quadrille",
+  "Diretusk Boar": "Sanglier à grandes défenses",
+  "Plague Harvester": "Moissonneur de la peste",
+  "Antlion Charger": "Chargeur fourmi-lion",
+  "Drudge Osseodon": "Osséodon besogneux",
+  "Black Strider": "Arpenteuse noire",
+  "Elephant Tortoise": "Éléphant-tortue",
+  "Bramble Burrower": "Fouisseur épineux",
+  "Bramble Hulk": "Mastodonte épineux",
+  "Gargantuan Wasp": "Guêpe gargantuesque",
+  "Rageful Minotaur": "Minotaure enragé",
+  "Cinderback Crab": "Crabe dos-cendré",
+  "Vile Vulture": "Vautour ignoble",
+  "Goliath Shrike": "Pie-grièche colossale",
+  "Ravenous Cerberus": "Cerbère vorace",
+  "Giant Opossum": "Opossum géant",
+  "Alpha Primate": "Primate alpha",
+  "Mighty Silverfist": "Poing d'argent, le Puissant",
+  "Xyclucian, the Chimera": "Xyclucian, la Chimère",
+  "Rakkar, the Frozen Talon": "Rakkar, la Serre gelée",
+  "Vornas, the Fell Flame": "Vornas, la Flamme funeste",
+  "Great White One": "Le Grand Blanc",
+  "Scourge of the Skies": "Le Fléau des Cieux",
+  "The Blind Beast": "La Bête aveugle",
+  "The Crowbell": "Le Clochebeau",
+  "Rathbreaker": "Brise-muraille",
+  "The Devourer": "Le Dévoreur",
+  "The Abominable Yeti": "L'Abominable Yéti",
+  "Kabala, Constrictor Queen": "Kabala, Reine de la constriction"
+ },
+ "noms_fr_manquants": [
+  "The Frostborn Fiend"
+ ]
 }
