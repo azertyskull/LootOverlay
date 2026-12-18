@@ -1,7 +1,7 @@
 name: Banc Alt+E
 on:
   schedule:
-    - cron: "40 4 * * *"      # une fois par jour : quelques catégories collectées, puis la fiabilité recalculée
+    - cron: "40 4,16 * * *"   # deux fois par jour : quelques catégories collectées, puis la fiabilité recalculée
   workflow_dispatch:
 permissions:
   contents: write
