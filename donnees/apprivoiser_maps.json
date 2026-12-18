@@ -1756,5 +1756,335 @@
    "[DNT] Spirit Vessel",
    "[DNT] Spirit Vessel"
   ]
- ]
+ ],
+ "noms_cartes": {
+  "AlpineRidge": [
+   "Alpine Ridge",
+   "Crête alpine"
+  ],
+  "AridPlains": [
+   "Arid Plains",
+   "Plaines arides"
+  ],
+  "Augury": [
+   "Augury",
+   "Augure"
+  ],
+  "AzmerianRanges": [
+   "Azmerian Ranges",
+   "Crêtes azmériennes"
+  ],
+  "Backwash": [
+   "Backwash",
+   "Ressac"
+  ],
+  "Bastille": [
+   "Bastille",
+   "Bastille"
+  ],
+  "Bloodwood": [
+   "Bloodwood",
+   "Boisanglant"
+  ],
+  "BloomingField": [
+   "Blooming Field",
+   "Ghetto"
+  ],
+  "Bluff": [
+   "Bluff",
+   "Falaise"
+  ],
+  "BurialBog": [
+   "Burial Bog",
+   "Tourbière funéraire"
+  ],
+  "Caldera": [
+   "Caldera",
+   "Caldera"
+  ],
+  "Canyon": [
+   "Canyon",
+   "Canyon"
+  ],
+  "Cenotes": [
+   "Cenotes",
+   "Cenotes"
+  ],
+  "Channel": [
+   "Channel",
+   "Chenal"
+  ],
+  "Cliffside": [
+   "Cliffside",
+   "Escarpement"
+  ],
+  "Colony": [
+   "Colony",
+   "Colony"
+  ],
+  "Creek": [
+   "Creek",
+   "Crique"
+  ],
+  "CrimsonShores": [
+   "Crimson Shores",
+   "Rivages cramoisis"
+  ],
+  "Crypt": [
+   "Crypt",
+   "Crypte"
+  ],
+  "Decay": [
+   "Decay",
+   "Mezzanine"
+  ],
+  "Deforestation": [
+   "Deforestation",
+   "Deforestation"
+  ],
+  "DerelictMansion": [
+   "Derelict Mansion",
+   "Manoir délabré"
+  ],
+  "Deserted": [
+   "Deserted",
+   "Contrée déserte"
+  ],
+  "Epitaph": [
+   "Epitaph",
+   "Epitaph"
+  ],
+  "Flotsam": [
+   "Flotsam",
+   "Débris flottants"
+  ],
+  "Forge": [
+   "Forge",
+   "Forge"
+  ],
+  "Fortress": [
+   "Fortress",
+   "Forteresse"
+  ],
+  "FrozenFalls": [
+   "Frozen Falls",
+   "Chutes gelées"
+  ],
+  "Greenhouse": [
+   "Greenhouse",
+   "Serre"
+  ],
+  "Grimhaven": [
+   "Grimhaven",
+   "Havre sinistre"
+  ],
+  "Headland": [
+   "Headland",
+   "Promontoire"
+  ],
+  "HiddenGrotto": [
+   "Hidden Grotto",
+   "Hidden Grotto"
+  ],
+  "Hive": [
+   "Hive",
+   "Ruche"
+  ],
+  "IceCave": [
+   "Ice Cave",
+   "Caverne de glace"
+  ],
+  "LoftySummit": [
+   "Lofty Summit",
+   "Haut sommet"
+  ],
+  "LostTowers": [
+   "Lost Towers",
+   "Tours perdues"
+  ],
+  "Marrow": [
+   "Marrow",
+   "Entrailles"
+  ],
+  "Mesa": [
+   "Mesa",
+   "Mesa"
+  ],
+  "Mineshaft": [
+   "Mineshaft",
+   "Puits de mine"
+  ],
+  "Mire": [
+   "Mire",
+   "Bourbier"
+  ],
+  "Necropolis": [
+   "Necropolis",
+   "Nécropole"
+  ],
+  "Oasis": [
+   "Oasis",
+   "Oasis"
+  ],
+  "OrnateChambers": [
+   "Ornate Chambers",
+   "Salles ornées"
+  ],
+  "Overgrown": [
+   "Overgrown",
+   "Brousse"
+  ],
+  "Penitentiary": [
+   "Penitentiary",
+   "Pénitencier"
+  ],
+  "Pit": [
+   "Pit",
+   "Fosse"
+  ],
+  "Plantation": [
+   "Plantation",
+   "Plantation"
+  ],
+  "Plaza": [
+   "Plaza",
+   ""
+  ],
+  "Port": [
+   "Port",
+   "Port"
+  ],
+  "RaucousMenagerie": [
+   "Raucous Menagerie",
+   "Ménagerie tumultueuse"
+  ],
+  "Ravine": [
+   "Ravine",
+   "Ravin"
+  ],
+  "RazedFields": [
+   "Razed Fields",
+   "Champs dévastés"
+  ],
+  "Reservoir": [
+   "Reservoir",
+   "Reservoir"
+  ],
+  "Riverhold": [
+   "Riverhold",
+   "Fort-rivière"
+  ],
+  "Riverside": [
+   "Riverside",
+   "Berge"
+  ],
+  "Rockpools": [
+   "Rockpools",
+   "Estran"
+  ],
+  "Rugosa": [
+   "Rugosa",
+   "Rugosa"
+  ],
+  "Rupture": [
+   "Rupture",
+   "Rupture"
+  ],
+  "Rustbowl": [
+   "Rustbowl",
+   "Friche"
+  ],
+  "Sanctuary": [
+   "Sanctuary",
+   "Sanctuaire"
+  ],
+  "Sandspit": [
+   "Sandspit",
+   "Presqu'île"
+  ],
+  "Seepage": [
+   "Seepage",
+   "Seepage"
+  ],
+  "Sinkhole": [
+   "Sinkhole",
+   "Doline"
+  ],
+  "SinterRift": [
+   "Sinter Rift",
+   "Faille de scories"
+  ],
+  "Slash": [
+   "Slash",
+   "Coupe"
+  ],
+  "Slick": [
+   "Slick",
+   "Nappe souterraine"
+  ],
+  "Snowfall": [
+   "Snowfall",
+   "Chute de neige"
+  ],
+  "SpiderWoods": [
+   "Spider Woods",
+   "Bois aux araignées"
+  ],
+  "Spring_": [
+   "Spring",
+   "Source"
+  ],
+  "SteamingSprings": [
+   "Steaming Springs",
+   "Steaming Springs"
+  ],
+  "Steppe": [
+   "Steppe",
+   "Steppe"
+  ],
+  "Stronghold": [
+   "Stronghold",
+   "Place forte"
+  ],
+  "SulphuricCaverns": [
+   "Sulphuric Caverns",
+   "Cavernes sulfureuses"
+  ],
+  "Sump": [
+   "Sump",
+   "Puisard"
+  ],
+  "SunTemple": [
+   "Sun Temple",
+   "Temple du Soleil"
+  ],
+  "Swarm": [
+   "Swarm",
+   "Essaim"
+  ],
+  "Trenches": [
+   "Trenches",
+   "Tranchées"
+  ],
+  "VaalCity": [
+   "Vaal City",
+   "Cité vaal"
+  ],
+  "WaywardIsle": [
+   "Wayward Isle",
+   "Île imprévisible"
+  ],
+  "Wetlands": [
+   "Wetlands",
+   "Paluns"
+  ],
+  "Willow": [
+   "Willow",
+   "Bosquet"
+  ],
+  "Woodland": [
+   "Woodland",
+   "Forêt claire"
+  ]
+ }
 }
