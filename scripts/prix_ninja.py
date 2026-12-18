@@ -5,7 +5,7 @@ import json, os, time, urllib.parse, urllib.request
 LIGUE = "Conquerors of Wraeclast"
 UA = {"User-Agent": "loot-overlay/1.0"}
 ECHANGE = ["Currency", "Fragments", "Abyss", "UncutGems", "LineageSupportGems", "Essences", "SoulCores",
-           "Idols", "Runes", "Ritual", "Expedition", "Delirium", "Breach", "Verisium"]
+           "Idols", "Runes", "Ritual", "Expedition", "Delirium", "Breach", "Verisium", "Forgemarks"]
 UNIQUES = ["UniqueWeapons", "UniqueArmours", "UniqueAccessories", "UniqueJewels", "UniqueFlasks", "UniqueCharms",
            "UniqueTablets"]
 
