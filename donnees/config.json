@@ -1,0 +1,66 @@
+{
+ "version": "2026-12-18",
+ "explication": "zones (identifiants du journal du jeu, toutes langues) et listes lues par LootOverlay toutes les 6 h",
+ "ziggurat": "G_Endgame_Town",
+ "prefixe_repaire": "Hideout",
+ "salles_sekhemas": "Sanctum_",
+ "zone_chaos": "G3_10",
+ "entrees_epreuve": {
+  "G2_13": "Sekhemas",
+  "G3_10_Airlock": "Chaos"
+ },
+ "epreuve_uniques": {
+  "Sekhemas": [
+   "Temporalis",
+   "Grand Spectrum",
+   "Against the Darkness",
+   "Sandstorm Visage",
+   "Eshtera's Path",
+   "Safrin's Resolve",
+   "Zaida's Longevity",
+   "Sekhema's Resolve"
+  ],
+  "Chaos": [
+   "Glimpse of Chaos",
+   "Hateforge",
+   "Mahuxotl's Machination",
+   "The Adorned Diamond",
+   "Zerphi's Genesis"
+  ]
+ },
+ "epreuve_objets": {
+  "Sekhemas": [
+   "Djinn Barya",
+   "Test of Strength Barya",
+   "Test of Will Barya",
+   "Test of Cunning Barya",
+   "Test of Time Barya",
+   "Zarokh's Reliquary Key: Against the Darkness"
+  ],
+  "Chaos": [
+   "The Trialmaster's Reliquary Key"
+  ]
+ },
+ "categories_echange": [
+  "Currency",
+  "Fragments",
+  "Abyss",
+  "UncutGems",
+  "LineageSupportGems",
+  "Essences",
+  "SoulCores",
+  "Idols",
+  "Runes",
+  "Ritual",
+  "Expedition",
+  "Delirium",
+  "Breach",
+  "Verisium",
+  "Forgemarks"
+ ],
+ "sources": {
+  "ziggurat": "journal : « Set Source [The Ziggurat Refuge] » après G_Endgame_Town",
+  "epreuves": "journal (G2_13 -> Sanctum_*, G3_10_Airlock -> G3_10) ; récompenses : poe2db Zarokh / The Trialmaster",
+  "categories_echange": "poe.ninja, pages Economy de PoE2 (15 catégories du marché d'échange)"
+ }
+}
