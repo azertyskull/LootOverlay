@@ -3,7 +3,7 @@
 # objets de fin de jeu (ilvl >= 75). Limites du site d'échange respectées (en-têtes X-Rate-Limit, Retry-After).
 # Vie privée : seul l'OBJET est gardé ; le vendeur devient un pseudonyme illisible (HMAC avec une clé secrète),
 # utile seulement pour « une annonce par vendeur » ; nom de coffre, message de chuchotement… sont retirés.
-import hashlib, hmac, json, os, sys, time, urllib.parse
+import hashlib, hmac, json, os, sys, time, urllib.error, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import prix_trade as pt
 
@@ -53,9 +53,17 @@ def main():
                       open(os.path.join(DOSSIER, "%s_%s.json" % (cat, rarete)), "w", encoding="utf-8"),
                       ensure_ascii=False, separators=(",", ":"))
             print(cat, rarete, "total", s.get("total"), "gardées", len(annonces), flush=True)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:                              # trop de requêtes : on attend ce que le site demande, puis on arrête
+                attente = int((e.headers or {}).get("Retry-After") or 60)
+                print(cat, rarete, "limite du site atteinte : arrêt de ce passage (le site demande %d s)" % attente, flush=True)
+                break                                      # le passage suivant reprendra ici (catégories les plus anciennes)
+            print(cat, rarete, "ERREUR", repr(e), flush=True)
+            time.sleep(60)
         except Exception as e:
             print(cat, rarete, "ERREUR", repr(e), flush=True)
             time.sleep(60)
+        time.sleep(30)                                     # machines GitHub partagées : on reste très en dessous des limites
 
 if __name__ == "__main__":
     main()
