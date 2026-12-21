@@ -1,60 +1,71 @@
 {
- "date": "2026-12-20 20:28 UTC",
+ "date": "2026-12-21 12:27 UTC",
  "categories": {
   "accessory.amulet_rare": {
    "n": 57,
    "collecte": "2026-12-20 20:18 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
-   "modele_couverture95": 0.9122807017543859,
-   "modele_largeur95": 112697.9223923077,
-   "r2": -1.4233211930097989,
-   "largeur_sans_modele": 502.96054957102047
+   "moteur_couverture": 0.45454545454545453,
+   "moteur_largeur": 6.105006105006105,
+   "moteur_n": 11,
+   "modele_couverture95": 0.9298245614035088,
+   "modele_largeur95": 2025.0184697873474,
+   "r2": -0.1214857271957448,
+   "largeur_sans_modele": 470.83041371089803
   },
   "accessory.belt_rare": {
    "n": 60,
    "collecte": "2026-12-20 20:21 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
-   "modele_couverture95": 0.9166666666666666,
-   "modele_largeur95": 948.6080229636738,
-   "r2": -0.4082101414126311,
-   "largeur_sans_modele": 1039.1419852345946
+   "moteur_couverture": 0.8,
+   "moteur_largeur": 9.714285714285714,
+   "moteur_n": 10,
+   "modele_couverture95": 0.9333333333333333,
+   "modele_largeur95": 542.5077580306729,
+   "r2": 0.09109930925633858,
+   "largeur_sans_modele": 945.2436130748424
   },
   "accessory.ring_rare": {
    "n": 51,
    "collecte": "2026-12-20 20:20 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
-   "modele_couverture95": 0.9215686274509803,
-   "modele_largeur95": 8242.277413884227,
-   "r2": -0.12866267006868903,
-   "largeur_sans_modele": 1942.8515161002056
+   "moteur_couverture": 0.0,
+   "moteur_largeur": 3.9501182327317994,
+   "moteur_n": 1,
+   "modele_couverture95": 0.9019607843137255,
+   "modele_largeur95": 1011.722349555638,
+   "r2": 0.2346330691310945,
+   "largeur_sans_modele": 1767.2926441634409
   },
   "armour.boots_rare": {
    "n": 66,
    "collecte": "2026-12-19 20:07 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
+   "moteur_couverture": 0.0,
+   "moteur_largeur": 2.083333333333333,
+   "moteur_n": 1,
    "modele_couverture95": 0.9242424242424242,
-   "modele_largeur95": 15020.977359285187,
-   "r2": -0.5958146503932111,
-   "largeur_sans_modele": 2766.1910271090783
+   "modele_largeur95": 1965.1765604593882,
+   "r2": 0.011315864280246002,
+   "largeur_sans_modele": 2516.213291618775
   },
   "armour.buckler_rare": {
    "n": 60,
    "collecte": "2026-12-20 10:26 UTC",
-   "moteur_couverture": 0.36363636363636365,
-   "moteur_largeur": 6.018490754622689,
-   "moteur_n": 11,
-   "modele_couverture95": 0.9,
-   "modele_largeur95": 5897.69300515131,
-   "r2": -0.12453385268463979,
-   "largeur_sans_modele": 2118.976070512163
+   "moteur_couverture": 0.38461538461538464,
+   "moteur_largeur": 5.0,
+   "moteur_n": 13,
+   "modele_couverture95": 0.9166666666666666,
+   "modele_largeur95": 1054.7085778760793,
+   "r2": 0.18725242927771824,
+   "largeur_sans_modele": 1927.502329200822
+  },
+  "armour.chest_normal": {
+   "n": 57,
+   "collecte": "2026-12-21 12:20 UTC",
+   "moteur_couverture": 0.5833333333333334,
+   "moteur_largeur": 6.167168674698795,
+   "moteur_n": 12,
+   "modele_couverture95": 0.8947368421052632,
+   "modele_largeur95": 262.0105867960151,
+   "r2": -0.1062973049050171,
+   "largeur_sans_modele": 301.20481927710836
   },
   "armour.chest_rare": {
    "n": 63,
@@ -62,21 +73,32 @@
    "moteur_couverture": null,
    "moteur_largeur": null,
    "moteur_n": 0,
-   "modele_couverture95": 0.9206349206349206,
-   "modele_largeur95": 5822.343043654589,
-   "r2": -0.16317689474343466,
-   "largeur_sans_modele": 3302.6026490066247
+   "modele_couverture95": 0.9365079365079365,
+   "modele_largeur95": 2937.248480643648,
+   "r2": -0.028441893914339822,
+   "largeur_sans_modele": 2917.0074068488857
   },
   "armour.focus_rare": {
    "n": 66,
    "collecte": "2026-12-20 10:26 UTC",
-   "moteur_couverture": 0.0,
-   "moteur_largeur": 3.655702870220596,
-   "moteur_n": 10,
+   "moteur_couverture": 0.16666666666666666,
+   "moteur_largeur": 5.502804152516497,
+   "moteur_n": 12,
    "modele_couverture95": 0.9242424242424242,
-   "modele_largeur95": 3287.735784769076,
-   "r2": 0.2942428298206846,
-   "largeur_sans_modele": 9995.840954160763
+   "modele_largeur95": 10909.31117069889,
+   "r2": 0.19440361485900048,
+   "largeur_sans_modele": 9092.823158672374
+  },
+  "armour.gloves_normal": {
+   "n": 73,
+   "collecte": "2026-12-21 12:22 UTC",
+   "moteur_couverture": 0.48,
+   "moteur_largeur": 4.316774278561075,
+   "moteur_n": 25,
+   "modele_couverture95": 0.9315068493150684,
+   "modele_largeur95": 133.0863341960985,
+   "r2": 0.6272616046738018,
+   "largeur_sans_modele": 3012.0481927710866
   },
   "armour.gloves_rare": {
    "n": 52,
@@ -85,9 +107,20 @@
    "moteur_largeur": null,
    "moteur_n": 0,
    "modele_couverture95": 0.9230769230769231,
-   "modele_largeur95": 25851.252919645838,
-   "r2": -0.9755453292830305,
-   "largeur_sans_modele": 772.1129016542707
+   "modele_largeur95": 2322.8803735511337,
+   "r2": -0.047316079756255514,
+   "largeur_sans_modele": 702.3436635529814
+  },
+  "armour.helmet_normal": {
+   "n": 72,
+   "collecte": "2026-12-21 12:21 UTC",
+   "moteur_couverture": 0.4444444444444444,
+   "moteur_largeur": 4.11144578313253,
+   "moteur_n": 27,
+   "modele_couverture95": 0.9305555555555556,
+   "modele_largeur95": 3912.5432755455327,
+   "r2": 0.263397218670422,
+   "largeur_sans_modele": 7416.925068499587
   },
   "armour.helmet_rare": {
    "n": 61,
@@ -95,32 +128,32 @@
    "moteur_couverture": null,
    "moteur_largeur": null,
    "moteur_n": 0,
-   "modele_couverture95": 0.9016393442622951,
-   "modele_largeur95": 24925.081613965664,
-   "r2": -1.5591351790173493,
-   "largeur_sans_modele": 361.3881882611379
+   "modele_couverture95": 0.9344262295081968,
+   "modele_largeur95": 865.675667380237,
+   "r2": -0.4543057407809925,
+   "largeur_sans_modele": 347.5911470943492
   },
   "armour.quiver_rare": {
    "n": 70,
    "collecte": "2026-12-20 10:32 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
-   "modele_couverture95": 0.9142857142857143,
-   "modele_largeur95": 2026.6854955900062,
-   "r2": 0.1993840460615771,
-   "largeur_sans_modele": 6553.38095998975
+   "moteur_couverture": 0.2714285714285714,
+   "moteur_largeur": 5.0272539776075424,
+   "moteur_n": 70,
+   "modele_couverture95": 0.9285714285714286,
+   "modele_largeur95": 4935.520066799346,
+   "r2": 0.009129839667409212,
+   "largeur_sans_modele": 5961.207981677426
   },
   "armour.shield_rare": {
    "n": 64,
    "collecte": "2026-12-20 10:25 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
-   "modele_couverture95": 0.921875,
-   "modele_largeur95": 4495.813965805458,
-   "r2": 0.06829211154960058,
-   "largeur_sans_modele": 6096.079694269149
+   "moteur_couverture": 1.0,
+   "moteur_largeur": 8.973341473341474,
+   "moteur_n": 1,
+   "modele_couverture95": 0.9375,
+   "modele_largeur95": 1017.3825547082886,
+   "r2": 0.20926454890274393,
+   "largeur_sans_modele": 5535.283557448792
   },
   "flask.charm_rare": {
    "n": 0,
@@ -135,24 +168,24 @@
   "jewel_rare": {
    "n": 21,
    "collecte": "2026-12-20 20:27 UTC",
-   "moteur_couverture": 0.0,
-   "moteur_largeur": 7.311258278145697,
-   "moteur_n": 3,
-   "modele_couverture95": 0.9047619047619048,
-   "modele_largeur95": 5565.410296127896,
-   "r2": -0.4646658143352822,
-   "largeur_sans_modele": 523.5559040013871
+   "moteur_couverture": 0.2857142857142857,
+   "moteur_largeur": 6.805151641046948,
+   "moteur_n": 21,
+   "modele_couverture95": 0.8571428571428571,
+   "modele_largeur95": 625.2566263887237,
+   "r2": -0.14640988656778386,
+   "largeur_sans_modele": 476.24663556752665
   },
   "weapon.bow_rare": {
    "n": 59,
    "collecte": "2026-12-19 10:19 UTC",
-   "moteur_couverture": 0.0,
-   "moteur_largeur": 7.69603478307654,
-   "moteur_n": 3,
+   "moteur_couverture": 0.5882352941176471,
+   "moteur_largeur": 9.609580818526887,
+   "moteur_n": 17,
    "modele_couverture95": 0.8983050847457628,
-   "modele_largeur95": 131238.45083857537,
-   "r2": 0.05207469991764191,
-   "largeur_sans_modele": 41658.70191641233
+   "modele_largeur95": 1446.9940453001188,
+   "r2": 0.5794226245819469,
+   "largeur_sans_modele": 37848.358067167086
   },
   "weapon.claw_rare": {
    "n": 0,
@@ -162,24 +195,24 @@
   "weapon.crossbow_rare": {
    "n": 62,
    "collecte": "2026-12-19 10:20 UTC",
-   "moteur_couverture": 0.3333333333333333,
-   "moteur_largeur": 5.873152446667516,
-   "moteur_n": 9,
-   "modele_couverture95": 0.9354838709677419,
-   "modele_largeur95": 9092.039507527923,
-   "r2": 0.0019817838648827912,
-   "largeur_sans_modele": 7298.414704902442
+   "moteur_couverture": 0.5,
+   "moteur_largeur": 5.727433487845541,
+   "moteur_n": 14,
+   "modele_couverture95": 0.9193548387096774,
+   "modele_largeur95": 3763.039198595824,
+   "r2": 0.31460444389766207,
+   "largeur_sans_modele": 6619.552023200389
   },
   "weapon.dagger_rare": {
    "n": 57,
    "collecte": "2026-12-18 05:10 UTC",
-   "moteur_couverture": 0.5,
-   "moteur_largeur": 8.424366407229737,
-   "moteur_n": 4,
-   "modele_couverture95": 0.9298245614035088,
-   "modele_largeur95": 12200.199725177294,
-   "r2": 0.1573425266517865,
-   "largeur_sans_modele": 21906.987156033996
+   "moteur_couverture": 0.2777777777777778,
+   "moteur_largeur": 7.1970978748535845,
+   "moteur_n": 18,
+   "modele_couverture95": 0.9122807017543859,
+   "modele_largeur95": 4246.859479984241,
+   "r2": 0.3412458387521957,
+   "largeur_sans_modele": 19897.30584319697
   },
   "weapon.flail_rare": {
    "n": 0,
@@ -194,57 +227,57 @@
   "weapon.onemace_rare": {
    "n": 52,
    "collecte": "2026-12-18 05:11 UTC",
-   "moteur_couverture": 0.0,
-   "moteur_largeur": 5.235004998222114,
-   "moteur_n": 4,
+   "moteur_couverture": 0.2777777777777778,
+   "moteur_largeur": 3.2085945131878866,
+   "moteur_n": 18,
    "modele_couverture95": 0.9230769230769231,
-   "modele_largeur95": 546255.619840593,
-   "r2": -0.6176091447232221,
-   "largeur_sans_modele": 16714.4074461292
+   "modele_largeur95": 19240.416602839374,
+   "r2": 0.13874230796112563,
+   "largeur_sans_modele": 15203.48798036356
   },
   "weapon.onesword_rare": {
    "n": 64,
    "collecte": "2026-12-18 05:11 UTC",
-   "moteur_couverture": 0.0,
-   "moteur_largeur": 4.542857142857144,
-   "moteur_n": 4,
+   "moteur_couverture": 0.47368421052631576,
+   "moteur_largeur": 9.181739524535454,
+   "moteur_n": 19,
    "modele_couverture95": 0.90625,
-   "modele_largeur95": 6774.575684976302,
-   "r2": -0.08044243797033213,
-   "largeur_sans_modele": 3311.2582781456967
+   "modele_largeur95": 2036.6652520332434,
+   "r2": 0.1563299230816434,
+   "largeur_sans_modele": 3012.0481927710866
   },
   "weapon.sceptre_rare": {
    "n": 64,
    "collecte": "2026-12-19 10:26 UTC",
-   "moteur_couverture": 0.3333333333333333,
-   "moteur_largeur": 7.13234996666342,
-   "moteur_n": 3,
-   "modele_couverture95": 0.9375,
-   "modele_largeur95": 72983.83374534396,
-   "r2": -0.40293289613595995,
-   "largeur_sans_modele": 3066.079565872836
+   "moteur_couverture": 0.41935483870967744,
+   "moteur_largeur": 11.166422466422468,
+   "moteur_n": 31,
+   "modele_couverture95": 0.921875,
+   "modele_largeur95": 5024.325638640127,
+   "r2": 0.09405870528083893,
+   "largeur_sans_modele": 2786.9434455411683
   },
   "weapon.spear_rare": {
    "n": 64,
    "collecte": "2026-12-18 20:48 UTC",
-   "moteur_couverture": 0.14285714285714285,
-   "moteur_largeur": 5.368209255533199,
-   "moteur_n": 7,
-   "modele_couverture95": 0.921875,
-   "modele_largeur95": 8371.657953214906,
-   "r2": -0.09926803157505959,
-   "largeur_sans_modele": 7531.879160428804
+   "moteur_couverture": 0.13636363636363635,
+   "moteur_largeur": 8.469161581168175,
+   "moteur_n": 22,
+   "modele_couverture95": 0.9375,
+   "modele_largeur95": 3112.3511773307177,
+   "r2": 0.11088849267473422,
+   "largeur_sans_modele": 6851.5794419615495
   },
   "weapon.staff_rare": {
    "n": 65,
    "collecte": "2026-12-19 19:58 UTC",
-   "moteur_couverture": null,
-   "moteur_largeur": null,
-   "moteur_n": 0,
+   "moteur_couverture": 0.2727272727272727,
+   "moteur_largeur": 8.761932761571313,
+   "moteur_n": 44,
    "modele_couverture95": 0.9076923076923077,
-   "modele_largeur95": 27813.221946652695,
-   "r2": -0.33272571188040656,
-   "largeur_sans_modele": 7140.452547709335
+   "modele_largeur95": 3564.3620091803523,
+   "r2": 0.003588967800140286,
+   "largeur_sans_modele": 6480.349570445764
   },
   "weapon.twoaxe_rare": {
    "n": 0,
@@ -254,46 +287,46 @@
   "weapon.twomace_rare": {
    "n": 51,
    "collecte": "2026-12-18 20:51 UTC",
-   "moteur_couverture": 0.4,
-   "moteur_largeur": 5.230916695712792,
-   "moteur_n": 5,
-   "modele_couverture95": 0.9215686274509803,
-   "modele_largeur95": 14418.047526048369,
-   "r2": -0.18254548894291012,
-   "largeur_sans_modele": 12815.488675451488
+   "moteur_couverture": 0.5384615384615384,
+   "moteur_largeur": 6.566634927931181,
+   "moteur_n": 13,
+   "modele_couverture95": 0.8823529411764706,
+   "modele_largeur95": 499.0758622806279,
+   "r2": 0.5704877400172309,
+   "largeur_sans_modele": 11778.134985426828
   },
   "weapon.twosword_rare": {
    "n": 63,
    "collecte": "2026-12-18 20:50 UTC",
-   "moteur_couverture": 0.125,
-   "moteur_largeur": 10.264202667372349,
-   "moteur_n": 8,
+   "moteur_couverture": 0.3,
+   "moteur_largeur": 6.187747236553603,
+   "moteur_n": 20,
    "modele_couverture95": 0.9206349206349206,
-   "modele_largeur95": 5668.06981961987,
-   "r2": -0.019244662798735268,
-   "largeur_sans_modele": 2720.4124341954007
+   "modele_largeur95": 716.0751414736773,
+   "r2": 0.4298170317142159,
+   "largeur_sans_modele": 2468.6697618066314
   },
   "weapon.wand_rare": {
    "n": 66,
    "collecte": "2026-12-19 10:20 UTC",
-   "moteur_couverture": 0.0,
-   "moteur_largeur": 12.229718543046356,
-   "moteur_n": 2,
-   "modele_couverture95": 0.9090909090909091,
-   "modele_largeur95": 17233.18586655381,
-   "r2": -0.11673347751603935,
-   "largeur_sans_modele": 9723.751951246868
+   "moteur_couverture": 0.26666666666666666,
+   "moteur_largeur": 12.794737774627922,
+   "moteur_n": 45,
+   "modele_couverture95": 0.9242424242424242,
+   "modele_largeur95": 7544.262115425708,
+   "r2": 0.028887467496468755,
+   "largeur_sans_modele": 8843.884205945113
   },
   "weapon.warstaff_rare": {
    "n": 60,
    "collecte": "2026-12-18 20:57 UTC",
-   "moteur_couverture": 0.625,
-   "moteur_largeur": 5.4571797363531545,
-   "moteur_n": 8,
+   "moteur_couverture": 0.48,
+   "moteur_largeur": 6.887266634753472,
+   "moteur_n": 25,
    "modele_couverture95": 0.9166666666666666,
-   "modele_largeur95": 6948.943782919469,
-   "r2": 0.3051378450700526,
-   "largeur_sans_modele": 23747.71289961317
+   "modele_largeur95": 7108.053496644715,
+   "r2": 0.23908522326775183,
+   "largeur_sans_modele": 21552.64101397892
   }
  }
 }
